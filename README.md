@@ -33,4 +33,4 @@
 4. Scan QR Code dengan Expo Go di HP
 
 ## 🔗 Live Preview
-[Cek di Expo Snack](link_snack_anda)
+[Cek di Expo Snack](https://snack.expo.dev/@itamgosong/shoplist-app)
